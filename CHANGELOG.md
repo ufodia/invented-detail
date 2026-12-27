@@ -2,6 +2,10 @@
 
 All notable changes to Invented Detail are documented here. The project follows [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+- Link the app back to the Selimoglu studio and keep one support link, in the footer.
+
 ## 1.0.0 — 2026-11-14
 
 First public release.
