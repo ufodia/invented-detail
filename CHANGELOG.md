@@ -5,6 +5,8 @@ All notable changes to Invented Detail are documented here. The project follows 
 ## Unreleased
 
 - Link the app back to the Selimoglu studio and keep one support link, in the footer.
+- Give search engines and link previews an accurate title, description and share image, describe the tool in structured data, and link the page to its guide on selimoglu.org.
+- Send visitors from the old vercel.app address to the selimoglu.org one.
 
 ## 1.0.0 — 2026-11-14
 
